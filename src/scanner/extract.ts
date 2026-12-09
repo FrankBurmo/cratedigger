@@ -19,28 +19,28 @@ export async function extractTags(
     title: common.title ?? null,
     artist: common.artist ?? null,
     album: common.album ?? null,
-    albumartist: common.albumartist ?? null,
+    albumartist: common.albumArtist ?? null,
     year: common.year !== undefined ? String(common.year) : null,
-    tracknumber: common.track?.no !== undefined && common.track.no !== null
-      ? String(common.track.no)
+    tracknumber: common.trackNumber !== undefined && common.trackNumber !== null
+      ? String(common.trackNumber)
       : null,
-    totaltracks: common.track?.of !== undefined && common.track.of !== null
-      ? String(common.track.of)
+    totaltracks: common.trackTotal !== undefined && common.trackTotal !== null
+      ? String(common.trackTotal)
       : null,
-    discnumber: common.disk?.no !== undefined && common.disk.no !== null
-      ? String(common.disk.no)
+    discnumber: common.discNumber !== undefined && common.discNumber !== null
+      ? String(common.discNumber)
       : null,
-    totaldiscs: common.disk?.of !== undefined && common.disk.of !== null
-      ? String(common.disk.of)
+    totaldiscs: common.discTotal !== undefined && common.discTotal !== null
+      ? String(common.discTotal)
       : null,
-    genre: common.genre?.[0] ?? null,
-    comment: common.comment?.[0]?.text ?? null,
-    composer: common.composer?.[0] ?? null,
+    genre: common.genres?.[0] ?? null,
+    comment: common.comments?.[0]?.text ?? null,
+    composer: common.composers?.[0] ?? null,
 
-    mb_trackid: common.musicbrainz_recordingid ?? null,
-    mb_albumid: common.musicbrainz_albumid ?? null,
-    mb_artistid: common.musicbrainz_artistid?.[0] ?? null,
-    mb_albumartistid: common.musicbrainz_albumartistid?.[0] ?? null,
+    mb_trackid: common.mbRecordingId ?? null,
+    mb_albumid: common.mbReleaseId ?? null,
+    mb_artistid: common.mbArtistId?.[0] ?? null,
+    mb_albumartistid: common.mbAlbumArtistId?.[0] ?? null,
 
     duration: format.duration ?? null,
     bitrate: format.bitrate ? Math.round(format.bitrate / 1000) : null,
