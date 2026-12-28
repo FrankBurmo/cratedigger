@@ -12,11 +12,11 @@
   "keywords": ["mcp", "music", "id3", "tags", "metadata"],
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "better-sqlite3": "^12.11.1",
     "dotenv": "^18.0.10",
     "fast-glob": "^3.3.3",
-    "music-metadata": "^13.5.1",
+    "music-metadata": "^13.6.3",
     "musicbrainz-api": "^2.1.0",
     "node-taglib-sharp": "^6.0.3",
     "zod": "^4.6.7"
